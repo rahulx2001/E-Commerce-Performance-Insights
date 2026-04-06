@@ -5,3 +5,4 @@
 - docs: note the Power BI file in the project
 - docs: note the case study document
 - docs: record the README summary
+- docs: note the case study audience
