@@ -2,3 +2,4 @@
 
 - docs: note the performance case study sections
 - docs: record the dashboard questions covered in the case study
+- docs: note the Power BI file in the project
