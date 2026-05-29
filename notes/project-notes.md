@@ -4,3 +4,4 @@
 - docs: record the dashboard questions covered in the case study
 - docs: note the Power BI file in the project
 - docs: note the case study document
+- docs: record the README summary
