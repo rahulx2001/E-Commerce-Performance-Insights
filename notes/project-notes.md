@@ -8,3 +8,4 @@
 - docs: note the case study audience
 - 2026-06-02: docs: update notes on the performance case study
 - 2026-06-02: docs: update notes on the performance case study (2)
+- 2026-06-02: docs: update notes on the performance case study (3)
