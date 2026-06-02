@@ -6,3 +6,4 @@
 - docs: note the case study document
 - docs: record the README summary
 - docs: note the case study audience
+- 2026-06-02: docs: update notes on the performance case study
