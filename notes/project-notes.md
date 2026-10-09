@@ -191,3 +191,4 @@
 - 2026-09-23: docs: update notes on the performance case study (34)
 - 2026-10-09: docs: update notes on the performance case study
 - 2026-10-09: docs: update notes on the performance case study (2)
+- 2026-10-09: docs: update notes on the performance case study (3)
